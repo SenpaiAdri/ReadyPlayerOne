@@ -1,0 +1,5 @@
+ADMIN, ADMIN, 416, 1, 1, 1, 1, 1, 1, 1, 1, 1
+SAMPLE, SAMPLE, 340, 1, 1, 1, 1, 1, 1, 1, 1, 1
+test, test, 416, 1, 1, 1, 1, 1, 1, 1, 1, 1
+userTesting, userTesting, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0
+Adrian, 12345, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0
